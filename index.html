@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ชีทเวิร์ก ตลาดชีทสรุป</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@500;600&family=IBM+Plex+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--ink:#17193b;--mute:#5d6080;--main:#4338ca;--hi:#ffe45c;--line:#e3e5f0}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 'IBM Plex Sans Thai',sans-serif}
+h1,h2,h3{font-family:Mitr,sans-serif;line-height:1.35}
+.w{max-width:1040px;margin:auto;padding:0 18px}
+button,input,select{font:inherit;color:inherit}
+.btn{background:var(--main);color:#fff;border:0;border-radius:12px;padding:11px 20px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:var(--hi);color:#17193b}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#sample{scroll-margin-top:60px}[hidden]{display:none!important}</style></head><body>
+<style>nav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}nav .w{display:flex;justify-content:space-between;align-items:center;padding-block:10px}.logo{font:600 22px Mitr}.logo span{background:var(--hi);padding:0 6px;border-radius:6px;color:#17193b}
+.hero{background:#4338ca;color:#fff;padding:52px 0 60px}.hero h1{font-size:clamp(30px,7vw,52px)}mark{background:var(--hi);color:#17193b;padding:0 8px;border-radius:8px}.hero p{margin:14px 0 24px;max-width:520px}.search{width:100%;max-width:560px;border:0;border-radius:14px;padding:15px 18px;background:#fff;color:#17193b}</style>
+<nav><div class="w"><div class="logo">ชีท<span>เวิร์ก</span></div><a class="btn alt" href="#sell">ลงขายชีท</a></div></nav>
+<header class="hero"><div aria-hidden="true"><div class="deco d1" style="background:#ffe45c;rotate:9deg">∑</div><div class="deco d2" style="background:#9ee6c8;rotate:-11deg">A+</div><div class="deco d3" style="background:#fff;rotate:6deg">✎</div></div><div class="w"><h1>สอบใกล้แล้ว<br>หา<mark>ชีทสรุป</mark>ที่ใช่</h1><p>รวมชีทสรุปจากเพื่อนและรุ่นพี่ทุกวิชา ดูตัวอย่างก่อนซื้อ คนเก่งวิชาไหนก็เปิดร้านได้</p><input id="q" class="search" type="search" placeholder="ค้นหาชื่อวิชา เช่น แคลคูลัส" aria-label="ค้นหาชีท"></div></header>
+<style>section.w{padding-top:40px;padding-bottom:8px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 20px}.chip{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 15px;cursor:pointer}.chip[aria-pressed=true]{background:#17193b;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:14px}.item{display:flex;flex-direction:column;justify-content:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-align:left;cursor:pointer;padding:0;transition:transform .15s}.item:hover{transform:translateY(-4px)}
+.cover{height:130px;flex:none;display:grid;place-items:center;font:600 44px Mitr;color:#17193b}.info{padding:12px}.info h3{font-size:16px}.info small{color:var(--mute)}.price{font:600 20px Mitr;margin-top:6px}.note{font-size:13px;color:var(--mute)}</style>
+<section class="w"><h2>ชีทน่าอ่าน</h2><p class="note">ข้อมูลทั้งหมดเป็นตัวอย่างสำหรับสาธิต</p><div class="chips" id="chips"></div><div class="grid" id="grid"></div></section>
+<style>.sheet{background:#fff;color:#17193b;border-radius:18px;padding:18px;margin-top:14px;box-shadow:0 14px 34px #4b2bb030;border-top:10px solid #8a3ae0}.sheet h3{margin:18px 0 8px;padding:6px 12px;border-radius:10px;background:#e7ddff}.sheet table{width:100%;border-collapse:collapse;font-size:14px}.sheet th,.sheet td{border:1px solid #cfd1e6;padding:6px 8px;text-align:left;vertical-align:top}.sheet th{background:#ffe45c}.sheet summary{cursor:pointer;background:#d5f5e8;padding:10px 12px;border-radius:10px;font-weight:600;margin-top:12px}.xs td,.xs th{text-align:center;padding:5px 2px}</style>
+<section class="w" id="sample"><h2>อ่านชีทตัวอย่างจริง</h2><article class="sheet"><h2 style="font-size:21px">สถิติเบื้องต้น: ค่ากลางและการกระจาย</h2>
+<h3>1. สูตรสำคัญ</h3><table><tr><th style="width:38%">ค่าสถิติ</th><th>ความหมายหรือสูตร</th></tr><tr><td>ค่าเฉลี่ยเลขคณิต</td><td>ผลรวมข้อมูล ÷ จำนวนข้อมูล</td></tr><tr><td>มัธยฐาน</td><td>ค่าตรงกลางเมื่อเรียงข้อมูลแล้ว ถ้ามีจำนวนคู่ ให้เฉลี่ยสองค่ากลาง</td></tr><tr><td>ฐานนิยม</td><td>ค่าที่พบบ่อยที่สุด</td></tr><tr><td>พิสัย</td><td>ค่าสูงสุด − ค่าต่ำสุด</td></tr><tr><td>ความแปรปรวนของประชากร</td><td>Σ(x − μ)² ÷ N</td></tr><tr><td>ความแปรปรวนของตัวอย่าง</td><td>Σ(x − x̄)² ÷ (n − 1)</td></tr><tr><td>ส่วนเบี่ยงเบนมาตรฐาน</td><td>รากที่สองของความแปรปรวน</td></tr></table>
+<h3 style="background:#d5f5e8">2. ตัวอย่างทำให้ดู</h3><p>คะแนนสอบของนักเรียนทั้งกลุ่ม 6 คน คือ 4, 6, 7, 7, 8, 10 (ถือเป็นประชากร)</p><p>ค่าเฉลี่ย = 42 ÷ 6 = 7<br>มัธยฐาน = (7 + 7) ÷ 2 = 7<br>ฐานนิยม = 7<br>พิสัย = 10 − 4 = 6</p><table class="xs"><tr><th>x</th><th>4</th><th>6</th><th>7</th><th>7</th><th>8</th><th>10</th></tr><tr><td>x − μ</td><td>−3</td><td>−1</td><td>0</td><td>0</td><td>1</td><td>3</td></tr><tr><td>(x − μ)²</td><td>9</td><td>1</td><td>0</td><td>0</td><td>1</td><td>9</td></tr></table><p>ความแปรปรวน = 20 ÷ 6 ≈ 3.33<br>ส่วนเบี่ยงเบนมาตรฐาน ≈ 1.83</p>
+<h3 style="background:#ffe0ee">3. จุดที่มักพลาด</h3><p>ต้องเรียงข้อมูลก่อนหามัธยฐาน และต้องดูว่าโจทย์เป็นประชากรหรือตัวอย่าง เพราะใช้ตัวหารต่างกัน ถ้ามีค่าที่สูงหรือต่ำผิดปกติ มัธยฐานมักเป็นตัวแทนข้อมูลได้ดีกว่าค่าเฉลี่ย</p>
+<h3 style="background:#fff3b0">4. ลองทำเอง</h3><p>ข้อมูลตัวอย่างชุดหนึ่งคือ 9, 3, 5, 13, 5 จงหา ก) ค่าเฉลี่ย ข) มัธยฐาน ค) ฐานนิยม ง) พิสัย จ) ความแปรปรวนของตัวอย่าง ฉ) ส่วนเบี่ยงเบนมาตรฐานของตัวอย่าง</p><details><summary>กดดูเฉลย</summary><p>เรียงข้อมูลเป็น 3, 5, 5, 9, 13<br>ก) 35 ÷ 5 = 7<br>ข) 5<br>ค) 5<br>ง) 13 − 3 = 10<br>จ) (16 + 4 + 4 + 4 + 36) ÷ 4 = 16<br>ฉ) รากที่สองของ 16 = 4</p></details></article></section>
+
+<style>.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.box b{font:600 30px Mitr;color:var(--main)}@media(prefers-color-scheme:dark){.box b{color:#a5b4fc}}</style>
+<section class="w"><h2>ซื้อง่ายใน 3 ขั้น</h2><div class="steps"><div class="box"><b>1</b><h3>ค้นหาวิชา</h3><p>เลือกหมวดหรือพิมพ์ชื่อวิชา</p></div><div class="box"><b>2</b><h3>ดูตัวอย่าง</h3><p>เช็กเนื้อหาและราคาให้ตรงใจ</p></div><div class="box"><b>3</b><h3>สั่งซื้อ</h3><p>ชำระเงินแล้วแอดมินส่งไฟล์ให้</p></div></div></section>
+<style>.form{display:grid;gap:12px;max-width:520px;margin-top:14px}.form input,.form select{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}#calc{background:var(--hi);color:#17193b;padding:12px;border-radius:10px}</style>
+<section class="w" id="sell"><div class="box"><h2>เปิดร้านขายชีทของคุณ</h2><p>ค่าคอมมิชชัน 20% เมื่อขายได้ (อัตราทดลอง)</p><form class="form" id="f"><label>ชื่อชีท<input id="t" required maxlength="50"></label><label>หมวดวิชา<select id="c"></select></label><label>ราคา (บาท)<input id="p" type="number" min="10" max="999" value="50" required></label><div id="calc"></div><label><input type="checkbox" required style="width:auto"> ฉันสรุปชีทนี้เอง</label><button class="btn">ลองเพิ่มลงหน้าร้าน</button><p class="note" id="ok" role="status"></p></form></div></section>
+<style>footer.w{padding-top:32px;padding-bottom:40px}dialog{border:0;border-radius:18px;padding:22px;width:min(420px,92vw);background:var(--card);color:var(--ink)}dialog::backdrop{background:#0008}.page{border:1px dashed var(--mute);border-radius:10px;padding:16px;margin:14px 0}.page i{display:block;height:9px;border-radius:5px;background:var(--line);margin:11px 0}.row{flex-wrap:wrap;display:flex;gap:10px;justify-content:flex-end}
+@media(prefers-color-scheme:dark){:root{--bg:#10112a;--card:#1b1d3d;--ink:#f1f2ff;--mute:#b0b3d4;--line:#33366a}}</style>
+<footer class="w"><div class="box"><h3>กติกาของเรา</h3><p>รับเฉพาะชีทที่ผู้ขายสรุปเอง ไม่รับสไลด์อาจารย์ หนังสือสแกน หรือข้อสอบที่ไม่ได้รับอนุญาต และห้ามส่งต่อไฟล์ที่ซื้อ</p></div><p class="note" style="margin-top:14px">เว็บต้นแบบเพื่อการเรียน ยังไม่มีการรับชำระเงินจริง</p></footer>
+<dialog id="d"><h3 id="dt"></h3><p class="note" id="dm"></p><div class="page"><b>ตัวอย่างหน้าชีท</b><i></i><i style="width:80%"></i><i style="width:92%;background:#ffe45c"></i><i style="width:60%"></i></div><p class="price" id="dp"></p><p id="done" role="status"></p><div class="row"><button class="chip" onclick="d.close()">ปิด</button><button class="btn alt" id="read" hidden>อ่านชีทจริง</button><button class="btn" id="buy">ทดลองสั่งซื้อ</button></div></dialog>
+<style>
+body{background:radial-gradient(circle at 0 25%,#ff8fc74d,transparent 360px),radial-gradient(circle at 100% 55%,#4fd8ff4d,transparent 380px),radial-gradient(circle at 10% 85%,#ffd84a4d,transparent 360px),var(--bg)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#5b2be0,#b32fc4 45%,#ff4f8b 75%,#ff9a3d);background-size:180% 180%;animation:flow 10s ease infinite alternate;border-radius:0 0 36px 36px;padding-bottom:70px}
+.hero .w{position:relative;z-index:1}.hero h1{text-shadow:0 4px 0 #2b0f7a66}
+@keyframes flow{to{background-position:100% 100%}}
+.deco{position:absolute;font:600 34px Mitr;width:64px;height:78px;display:grid;place-items:center;border-radius:12px;box-shadow:0 10px 24px #0003;color:#17193b;animation:bob 4s ease-in-out infinite alternate}
+@keyframes bob{to{translate:0 -14px}}
+mark{display:inline-block;rotate:-3deg;box-shadow:5px 5px 0 #17193b}
+.search{box-shadow:0 12px 30px #2b0f7a55}
+.btn{background:linear-gradient(100deg,#6d35f0,#ec3f93);color:#fff;box-shadow:0 7px 18px #d93ba055}.btn.alt{background:linear-gradient(100deg,#ffe45c,#ffb347);color:#17193b}
+.chip[aria-pressed=true]{background:linear-gradient(100deg,#6d35f0,#ec3f93);border-color:transparent}
+.item{border:2px solid transparent;border-radius:20px;box-shadow:0 10px 26px #4b2bb026}.item:hover{transform:translateY(-6px) rotate(-1deg);border-color:#b32fc4}
+.cover{position:relative;overflow:hidden}.cover::before,.cover::after{content:"";position:absolute;border-radius:50%;background:#ffffff59}.cover::before{width:100px;height:100px;top:-35px;right:-25px}.cover::after{width:64px;height:64px;bottom:-22px;left:-12px}
+.cover span{position:relative;z-index:1;background:#fff;width:76px;height:88px;display:grid;place-items:center;border-radius:12px;rotate:-7deg;box-shadow:7px 7px 0 #17193b26}
+.price{color:#d6247a}
+.steps .box{border:0;color:#17193b;box-shadow:0 10px 24px #4b2bb022}.steps .box:nth-child(1){background:#ffe678}.steps .box:nth-child(2){background:#a9efd5}.steps .box:nth-child(3){background:#ffc4de}.steps .box b{color:#4b1fc0}
+#sell .box{border:3px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(120deg,#6d35f0,#ec3f93,#ff9a3d) border-box;box-shadow:0 16px 40px #6d35f030}
+h2::after{content:"";display:block;width:64px;height:6px;border-radius:9px;margin-top:4px;background:linear-gradient(90deg,#6d35f0,#ec3f93,#ffb347)}
+@media(min-width:760px){.d1{right:12%;top:50px}.d2{right:25%;top:170px}.d3{right:7%;top:225px}}
+@media(max-width:759px){.d1{right:18px;top:20px;scale:.75}.d2,.d3{display:none}}
+</style>
+<script>
+const $=i=>document.getElementById(i),cats=['คณิตศาสตร์','วิทยาศาสตร์','ภาษา','ศึกษาศาสตร์','บริหาร'],colors=['#ffe45c','#9ee6c8','#ffc2d4','#c9c4ff','#ffd0a3'],icons=['∑','⚛','Aก','✎','฿'];
+const data=[['แคลคูลัส 1 ฉบับเข้าใจง่าย',0,59],['สถิติเบื้องต้น',0,49],['ฟิสิกส์ทั่วไป กลศาสตร์',1,55],['เคมีพื้นฐาน',1,45],['English Grammar สรุปสั้น',2,39],['จิตวิทยาสำหรับครู',3,45],['การวัดและประเมินผล',3,50],['หลักการบัญชีเบื้องต้น',4,65]].map(a=>({t:a[0],c:a[1],p:a[2]}));
+let cat=-1,d=$('d');
+['ทั้งหมด',...cats].forEach((n,i)=>{const b=document.createElement('button');b.className='chip';b.textContent=n;b.setAttribute('aria-pressed',i==0);b.onclick=()=>{cat=i-1;[...$('chips').children].forEach(x=>x.setAttribute('aria-pressed',x==b));draw()};$('chips').append(b)});
+cats.forEach((n,i)=>$('c').add(new Option(n,i)));
+function el(tag,cls,text){const e=document.createElement(tag);e.className=cls;if(text)e.textContent=text;return e}
+function draw(){const q=$('q').value.trim().toLowerCase(),list=data.filter(s=>(cat<0||s.c==cat)&&s.t.toLowerCase().includes(q));$('grid').replaceChildren(...list.map(s=>{const b=el('button','item'),v=el('div','cover'),n=el('div','info');v.style.background=`linear-gradient(135deg,${colors[s.c]},${colors[(s.c+2)%5]})`;v.append(el('span','',icons[s.c]));n.append(el('h3','',s.t),el('small','',cats[s.c]),el('div','price','฿'+s.p));b.append(v,n);b.onclick=()=>{$('dt').textContent=s.t;$('dm').textContent=cats[s.c];$('dp').textContent='฿'+s.p;$('done').textContent='';$('read').hidden=s.t!='สถิติเบื้องต้น';d.showModal()};return b}));if(!list.length)$('grid').append(el('p','','ยังไม่มีชีทที่ค้นหา ลองคำอื่นดูนะ'))}
+function calc(){const p=+$('p').value||0;$('calc').textContent=`คุณได้รับ ${(p*.8).toFixed(2)} บาท · ค่าคอม ${(p*.2).toFixed(2)} บาท`}
+$('read').onclick=()=>{d.close();setTimeout(()=>$('sample').scrollIntoView(),50)};$('q').oninput=draw;$('p').oninput=calc;
+$('buy').onclick=()=>$('done').textContent='สั่งซื้อตัวอย่างสำเร็จ (ไม่มีการเก็บเงินจริง)';
+$('f').onsubmit=e=>{e.preventDefault();const t=$('t').value.trim();if(!t){$('ok').textContent='กรอกชื่อชีทก่อน';return}data.unshift({t,c:+$('c').value,p:+$('p').value});draw();$('ok').textContent='เพิ่มแล้ว เลื่อนขึ้นไปดูได้ (เป็นการสาธิต รีเฟรชแล้วจะหาย)'};
+draw();calc();
+</script></body></html>
